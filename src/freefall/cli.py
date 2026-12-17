@@ -784,8 +784,11 @@ def cmd_doctor(args) -> int:
             print(
                 f"  id {d.display_id}{main}: origin ({d.x:.0f},{d.y:.0f}) {d.width_pt:.0f}x{d.height_pt:.0f} {unit} @{d.scale:g}x"
             )
-        cx, cy = cursor_position()
-        print(f"  cursor at ({cx:.0f},{cy:.0f})")
+        try:
+            cx, cy = cursor_position()
+            print(f"  cursor at ({cx:.0f},{cy:.0f})")
+        except OSError:
+            print("  cursor unavailable (non-interactive desktop)")
     except Exception as exc:
         print(f"\nDisplays: error {exc}")
     print()
