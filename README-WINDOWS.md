@@ -4,6 +4,14 @@ A native Windows twin of the macOS `Freefall.app` (`app/`). Same Python brain
 (`src/freefall/`), same WebSocket protocol v1, same features — rebuilt with
 WPF, Win32 and UI Automation.
 
+## Install
+
+```powershell
+irm https://raw.githubusercontent.com/thelilcapi/freefall/main/install.ps1 | iex
+```
+
+Or download Freefall-Windows.zip from https://github.com/thelilcapi/freefall/releases, unzip, run Freefall.cmd.
+
 ## Run it
 
 ```powershell

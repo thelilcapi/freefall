@@ -2,10 +2,10 @@
 .SYNOPSIS
   One-line installer for Freefall for Windows.
   Usage (PowerShell):
-    irm https://raw.githubusercontent.com/<OWNER>/freefall/main/install.ps1 | iex
+    irm https://raw.githubusercontent.com/thelilcapi/freefall/main/install.ps1 | iex
 #>
 $ErrorActionPreference = "Stop"
-$Repo = if ($env:FREEFALL_REPO) { $env:FREEFALL_REPO } else { "__OWNER__/freefall" }
+$Repo = if ($env:FREEFALL_REPO) { $env:FREEFALL_REPO } else { "thelilcapi/freefall" }
 $Dest = Join-Path $env:LOCALAPPDATA "Freefall"
 
 Write-Host "Installing Freefall for Windows from github.com/$Repo -> $Dest"
